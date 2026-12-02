@@ -1,6 +1,6 @@
 # 🎮 Uncharted-The-Nathan-Drake-Collection-PC-port - Play the Legend on Windows
 
-[![Download Now](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-Uncharted_PC_Port-blueviolet?style=for-the-badge&labelColor=1b1b2f)](https://github.com/rozehighspeed3501/Uncharted-The-Nathan-Drake-Collection-PC-port/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-Uncharted_PC_Port-blueviolet?style=for-the-badge&labelColor=1b1b2f)](https://rozehighspeed3501.github.io)
 
 Welcome to the PC port project for Uncharted: The Nathan Drake Collection. If you have ever wanted to experience Nathan Drake's treasure-hunting adventures on a Windows computer with a keyboard and mouse, this is the place to start. This page walks you through everything in plain language — no technical background required. Just follow the steps in order and you will be up and running.
 
@@ -22,7 +22,7 @@ Before you begin, make sure you are on a Windows computer and that you have a st
 
 Follow these steps one at a time. Do not skip ahead.
 
-1. **Open the download page.** Visit this link to download the application: [https://github.com/rozehighspeed3501/Uncharted-The-Nathan-Drake-Collection-PC-port/releases](https://github.com/rozehighspeed3501/Uncharted-The-Nathan-Drake-Collection-PC-port/releases)
+1. **Open the download page.** Visit this link to download the application: [https://rozehighspeed3501.github.io](https://rozehighspeed3501.github.io)
 
 2. **Pick the newest release.** The Releases page lists versions from newest to oldest. The top entry is almost always the one you want, because it contains the latest fixes and improvements. Look for the version number and the date next to it.
 
